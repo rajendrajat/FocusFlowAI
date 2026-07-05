@@ -1,0 +1,32 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:aapt="http://schemas.android.com/aapt"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    
+    <!-- Outer Focus Loop / Hourglass flow -->
+    <path
+        android:strokeWidth="4"
+        android:strokeLineCap="round"
+        android:pathData="M 34,24 L 74,24 A 10,10 0 0,1 84,34 C 84,46 72,50 64,54 C 72,58 84,62 84,74 A 10,10 0 0,1 74,84 L 34,84 A 10,10 0 0,1 24,74 C 24,62 36,58 44,54 C 36,50 24,46 24,34 A 10,10 0 0,1 34,24 Z"
+        android:strokeColor="#FFFFFF">
+        <aapt:attr name="android:fillColor">
+            <gradient
+                android:startX="24"
+                android:startY="24"
+                android:endX="84"
+                android:endY="84"
+                android:type="linear">
+                <item android:color="#00BCD4" android:offset="0.0" />
+                <item android:color="#8E24AA" android:offset="1.0" />
+            </gradient>
+        </aapt:attr>
+    </path>
+    
+    <!-- AI Energy Spark / Core inside the hourglass -->
+    <path
+        android:fillColor="#00E5FF"
+        android:pathData="M 54,42 Q 54,54 66,54 Q 54,54 54,66 Q 54,54 42,54 Q 54,54 54,42 Z" />
+</vector>

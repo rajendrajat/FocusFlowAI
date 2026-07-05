@@ -1,0 +1,6 @@
+{
+  "name": "FocusFlow AI",
+  "description": "Your AI-powered productivity companion. Manage tasks, notes, calendar events, focus timer, habits, expenses, and converse with a smart AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
